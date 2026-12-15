@@ -1,0 +1,7 @@
+*
+!README.md
+!.gitignore
+!*.py
+!orbit.jsx
+!package.json
+!pnpm-lock.yaml
